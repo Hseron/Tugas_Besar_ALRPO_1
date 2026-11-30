@@ -28,6 +28,15 @@ void ubah_sanksi(Pegawai daftar[], int jumlahPegawai){
     }
     }while(indeks == -1);
     
-    
-    
+    int sanksi_baru;
+    cout << "kode sanksi baru: ";
+    cin >> sanksi_baru
+
+    while(sanksi_baru < 0 || sanksi_baru > 3){
+        cout << "Kode sanksi harus (0-3)!"
+        cout << "Masukkan kode sanksi baru(0-3): ";
+    cin >> sanksi_baru
+        }
+        daftar[indeks].kode_sanksi = sanksi_baru;
+    cout << "Status sanksi " << daftar[indeks].nama << "berhasil diubah.\n\n";
 }
