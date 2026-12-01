@@ -31,39 +31,10 @@ string formatRupiah(long long angka){
 	return "Rp " + formatRibuan(angka);
 }
 
-// Hapus spasi di awal dan akhir teks
-// (dipakai karena kategori di kalkulasi.cpp memiliki spasi: " Dasar ", " Baik ")
-string bersihkanSpasi(const string& teks){
-	size_t awal = 0;
-	size_t akhir = teks.size();
-	while (awal < akhir && isspace((unsigned char)teks[awal])){
-		awal++;
-	}
-	while (akhir > awal && isspace((unsigned char)teks[akhir - 1])){
-		akhir--;
-	}
-	return teks.substr(awal, akhir - awal);
-}
-
-// Mengubah teks menjadi huruf kecil (untuk pencarian nama tanpa peduli kapital)
+// Ubah teks menjadi huruf kecil (untuk pencarian nama tanpa peduli pake huruf kapitaldi awal)
 string keHurufKecil(string teks){
 	for (size_t i = 0; i < teks.size(); i++){
 		teks[i] = (char)tolower((unsigned char)teks[i]);
 	}
 	return teks;
-}
-
-// Membaca satu bilangan bulat dengan aman.
-// Jika yang diketik bukan angka, input diulang (program tidak macet).
-int bacaAngka(const string& label){
-	int nilai;
-	cout << label;
-	while (!(cin >> nilai)){
-		cin.clear();
-		cin.ignore(numeric_limits<streamsize>::max(), '\n');
-		cout << "Input harus berupa angka, silahkan ulangi" << endl;
-		cout << label;
-	}
-	cin.ignore(numeric_limits<streamsize>::max(), '\n');
-	return nilai;
 }
