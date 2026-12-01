@@ -1,4 +1,5 @@
 #define PEGAWAI_H
+#include pegawai.h
 #include <string>
 #include <iostream>
 using namespace std;
