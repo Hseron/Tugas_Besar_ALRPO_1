@@ -71,7 +71,7 @@ void tampilkanPegawai (const Pegawai daftar[], int jumlahPegawai  ){
 	}
 	cout << "========================================================================================================================" << endl;
 }
-void tampilkanStatistikUnit(const Pegawai daftar[], int jumlahPegawai){
+void tampilkan_statistik_unit(const Pegawai daftar[], int jumlahPegawai){
 
     long long totalAnggaran = 0;
     long long rerata = 0;
