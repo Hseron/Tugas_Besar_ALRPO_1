@@ -16,10 +16,10 @@ void hitungTunjangan(Pegawai daftar[], int poinBulan[][JUMLAH_BULAN], int jumlah
 	
 	//Tentukan kategori
 	if(jumlahPoin <= 1600 ){
-		daftar[i].kategori = " Dasar ";
+		daftar[i].kategori = "Dasar";
 	}
 	else if(jumlahPoin <= 2400){
-		daftar[i].kategori = " Baik ";
+		daftar[i].kategori = "Baik";
 	}
 	else {
 		daftar[i].kategori = "Istimewa";
