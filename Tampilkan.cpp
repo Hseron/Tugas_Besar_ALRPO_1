@@ -101,10 +101,10 @@ void tampilkan_statistik_unit(const Pegawai daftar[], int jumlahPegawai){
         }
 
     
-        if(daftar[i].kategori == " Dasar "){
+        if(daftar[i].kategori == "Dasar"){
             dasar++;
         }
-        else if(daftar[i].kategori == " Baik "){
+        else if(daftar[i].kategori == "Baik"){
             baik++;
         }
         else if(daftar[i].kategori == "Istimewa"){
