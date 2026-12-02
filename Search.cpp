@@ -1,6 +1,7 @@
 #include "pegawai.h"
 #include <string>
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 int cari_pegawai(Pegawai daftar[], int jumlahPegawai, string nama_cari){
@@ -92,7 +93,7 @@ void ubah_sanksi(Pegawai daftar[], int jumlahPegawai){
         }
         daftar[indeks].kode_sanksi = sanksi_baru;
     cout << "Status sanksi " << daftar[indeks].nama << "berhasil diubah.\n\n";
-    hitungTunjangan(daftar, pointBulan, jumlahPegawai);
+    hitungTunjangan(daftar, poinBulan, jumlahPegawai);
     tampilkan_pegawai(daftar, indeks);
-    tampilkan_statistik(daftar, JumlahPegawai);
+    tampilkan_statistik_unit(daftar, jumlahPegawai);
 }
