@@ -40,7 +40,7 @@ void hitungTunjangan(Pegawai daftar[], int poinBulan[][JUMLAH_BULAN], int jumlah
 				poinP2 = 800;
 			}
 		}
-		daftar[i].p2 = (poinP2/800) * it * 0.7;
+		daftar[i].p2 = (poinP2/800.0) * it * 0.7;
 		
 		//Tentukan P3 berdasarkan grade
 		int poinP3 = 0;
@@ -52,7 +52,7 @@ void hitungTunjangan(Pegawai daftar[], int poinBulan[][JUMLAH_BULAN], int jumlah
 				poinP3 = 400;
 			}
 		}
-		daftar[i].p3 = (poinP3/800) * it * 0.7;
+		daftar[i].p3 = (poinP3/800.0) * it * 0.7;
 	
 	//Tentukan Kode Sanksi dan Potongan 
 	daftar[i].potongan = (daftar[i].p2 + daftar[i].p3) * persenPotongan[daftar[i].kode_sanksi];
