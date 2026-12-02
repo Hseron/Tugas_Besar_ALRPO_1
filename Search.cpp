@@ -74,7 +74,7 @@ void ubah_sanksi(Pegawai daftar[], int jumlahPegawai){
     cout << "Nama Pegawai    : ";
     cin >> nama_cari;
     
-    int indeks = cari_pegawai(daftar, jumlahPegawai, nama_cari);
+    indeks = cari_pegawai(daftar, jumlahPegawai, nama_cari);
     
     if(indeks == -1){
         cout << "Pegawai tidak ditemukan." << endl;
