@@ -95,5 +95,5 @@ void ubah_sanksi(Pegawai daftar[], int jumlahPegawai, int poinBulan[][JUMLAH_BUL
     cout << "Status sanksi " << daftar[indeks].nama << "berhasil diubah.\n\n";
     hitungTunjangan(daftar, poinBulan, jumlahPegawai);
     tampilkan_pegawai(daftar, indeks);
-    tampilkan_statistik_unit(daftar, jumlahPegawai);
+    tampilkan_statistik(daftar, jumlahPegawai);
 }
