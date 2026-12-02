@@ -8,7 +8,7 @@ int main(){
     bool lanjut = true;
 const int max_pegawai = 100;
 Pegawai daftar[max_pegawai];
-int poinBulan[max_pegawai][Jumlah_Bulan];
+int poinBulan[max_pegawai][JUMLAH_BULAN];
 int jumlahPegawai = 0;
     
     while(lanjut){
