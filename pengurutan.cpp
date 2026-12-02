@@ -1,4 +1,6 @@
 #include "pegawai.h"
+#include <iostream>
+#include <iomanip>
 using namespace std;
 
 void tukar(Pegawai* a, Pegawai* b){
