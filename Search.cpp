@@ -66,7 +66,7 @@ void tampilkan_statistik(const Pegawai daftar[], int jumlahPegawai){
     cout << "Rerata         : Rp " << rupiah(rerata) << endl;
 }
 
-void ubah_sanksi(Pegawai daftar[], int jumlahPegawai){
+void ubah_sanksi(Pegawai daftar[], int jumlahPegawai, int poinBulan[][JUMLAH_BULAN]){
     string nama_cari;
     int indeks;
     
