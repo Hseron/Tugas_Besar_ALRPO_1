@@ -57,3 +57,34 @@ void inputData(Pegawai* daftar, int jumlahPegawai,int poinBulan[][JUMLAH_BULAN])
 	}
 	
 }
+void tampilkanDetailTunjangan(const Pegawai daftar[], int jumlahPegawai){
+
+    string labelsanksi;
+
+    for(int i = 0; i < jumlahPegawai; i++){
+
+        if(daftar[i].kode_sanksi == 0){
+            labelsanksi = "Tidak Ada (0%)";
+        }
+        else if(daftar[i].kode_sanksi == 1){
+            labelsanksi = "Ringan (25%)";
+        }
+        else if(daftar[i].kode_sanksi == 2){
+            labelsanksi = "Sedang (50%)";
+        }
+        else{
+            labelsanksi = "Berat (100%)";
+        }
+
+        cout << "\nNama     : " << daftar[i].nama << endl;
+        cout << "Grade    : " << daftar[i].grade << endl;
+        cout << "Sanksi   : " << labelsanksi << endl;
+        cout << "PK       : " << rupiah(daftar[i].pk)
+             << " (" << daftar[i].kategori << ")" << endl;
+        cout << "P1       : Rp " << rupiah(daftar[i].p1) << endl;
+        cout << "P2       : Rp " << rupiah(daftar[i].p2) << endl;
+        cout << "P3       : Rp " << rupiah(daftar[i].p3) << endl;
+        cout << "Potongan : Rp " << rupiah(daftar[i].potongan) << endl;
+        cout << "Total    : Rp " << rupiah(daftar[i].total_tunjangan) << endl;
+    }
+}
