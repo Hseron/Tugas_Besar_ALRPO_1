@@ -21,3 +21,34 @@ void urutkanBerdasarkanPK(Pegawai* data, int n){
 		}
 	}
 }
+
+void tampilkanUrutan(const Pegawai data[], int n){
+
+    cout << "\nHASIL PENGURUTAN" << endl;
+
+    cout << left
+         << setw(5) << "No"
+         << setw(15) << "Nama"
+         << setw(10) << "PK"
+         << "Sanksi" << endl;
+
+    for(int i = 0; i < n; i++){
+
+        string sanksi;
+
+        if(data[i].kode_sanksi == 0)
+            sanksi = "Tidak ada";
+        else if(data[i].kode_sanksi == 1)
+            sanksi = "Ringan";
+        else if(data[i].kode_sanksi == 2)
+            sanksi = "Sedang";
+        else
+            sanksi = "Berat";
+
+        cout << left
+             << setw(5) << i + 1
+             << setw(15) << data[i].nama
+             << setw(10) << rupiah(data[i].pk)
+             << sanksi << endl;
+    }
+}
