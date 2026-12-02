@@ -35,7 +35,7 @@ int jumlahPegawai = 0;
 tampilkanUrutan(daftar, jumlahPegawai);
     }
     else if(aksi == 7){
-        ubah_sanksi(daftar, jumlahPegawai);
+        ubah_sanksi(daftar, jumlahPegawai, poinBulan);
     }
     else if(aksi == 8){
         lanjut = false;
