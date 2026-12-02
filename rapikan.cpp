@@ -2,6 +2,8 @@
 #include <iostream>
 #include <limits>
 #include <cctype>
+#include <string>
+#include <sstream>
 using namespace std;
 
 // Ada titik di angka ribuan
@@ -10,7 +12,10 @@ string formatRibuan(long long angka){
 	if (negatif){
 		angka = -angka;
 	}
-	string digit = to_string(angka);
+	stringstream ss;
+	ss << angka;
+	
+	string digit = ss.str();
 	string hasil = "";
 	int hitung = 0;
 	for (int i = (int)digit.size() - 1; i >= 0; i--){

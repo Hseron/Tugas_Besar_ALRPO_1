@@ -21,13 +21,15 @@ void inputData(Pegawai* daftar, int jumlahPegawai,int poinBulan[][JUMLAH_BULAN])
 		cout << "\nPegawai ke-" << (i+1) << endl;
 		
 		//Input Nama
-		cout << "Nama		: " << endl;
-		cin >> (daftar + i)->nama;
+		cout << "Nama		: ";
+		getline(cin >> ws, (daftar + i)->nama);
 		
 		//Input Grade
-		cout << "Grade		: " << endl;
+		cout << "Grade		: ";
 		cin >> (daftar + i)->grade;
-		while ((daftar + i)-> grade < 10 || (daftar + i)-> grade > 14){
+		while (cin.fail() || (daftar + i)-> grade < 10 || (daftar + i)-> grade > 14){
+			cin.clear();
+			cin.ignore(10000, '\n');
 			cout << "Grade tidak terdaftar, silahkan ulangi" << endl;
 			cout << "Grade		: ";
 			cin >> (daftar + i)->grade;

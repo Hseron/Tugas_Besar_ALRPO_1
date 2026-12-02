@@ -1,11 +1,14 @@
 #include <iostream>
 #include "pegawai.h"
 #include <iomanip>
+#include <sstream>
 using namespace std;
 
 //Nilai Ribuan Rupiah
 string rupiah(long long nilai){
-	string s = to_string(nilai);
+	stringstream ss;
+	ss << nilai;
+	string s = ss.str();
 	for (int i = s.length() - 3;i > 0;i-=3){
 		s.insert(i, ".");
 	}

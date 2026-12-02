@@ -27,4 +27,5 @@ void tampilkan_statistik_unit(const Pegawai[], int);
 int  cari_pegawai(Pegawai[], int, string);
 void ubah_sanksi(Pegawai[], int, int[][JUMLAH_BULAN]);
 string rupiah(long long);
+void tampilkanDetailTunjangan(const Pegawai[], int);
 #endif
