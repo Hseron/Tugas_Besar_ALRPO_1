@@ -45,7 +45,7 @@ void inputData(Pegawai* daftar, int jumlahPegawai,int poinBulan[][JUMLAH_BULAN])
 		//Input Poin Bulan (Jan-Jun)
 		string namaBulan[JUMLAH_BULAN] = {"Jan","Feb","Mar","Apr","Mei","Jun"};
 		
-		for (int j=0;j++<JUMLAH_BULAN;j++){
+		for (int j=0;j < JUMLAH_BULAN;j++){
 			cout << "Poin " << namaBulan[j] << ": ";
 			cin >> poinBulan[i][j];
 			while(poinBulan[i][j] < 0 || poinBulan[i][j]>600){
