@@ -4,13 +4,14 @@ using namespace std;
 
 int main(){
     int aksi;
-    int jumlahPegawai = 0;
+    
     bool lanjut = true;
-
-Pegawai daftar[];
-int poinBulan[][JUMLAH_BULAN];
+const int max_pegawai = 100;
+Pegawai daftar[max_pegawai];
+int poinBulan[max_pegawai][Jumlah_Bulan];
 int jumlahPegawai = 0;
-    while(lanjut)
+    
+    while(lanjut){
     cout << "1. /input_jumlah_pegawai" << endl << "2. /input_data" << endl << "3. /kalkulasi" << endl << "4. /tampilkan_rekap" << endl << "5. /tampilkan_statistik" << endl << "6. /urutkan_pegawai" << endl << "7. /search" << endl << "8. /keluar" << endl;
     cout << "Aksi(ketik_angka_saja): ";
     cin >> aksi;
@@ -24,7 +25,7 @@ int jumlahPegawai = 0;
         hitungTunjangan(daftar, poinBulan, jumlahPegawai);
     }
     else if(aksi == 4){
-        tampilkanPegawai(daftar[], jumlahPegawai);
+        tampilkanPegawai(daftar, jumlahPegawai);
     }
     else if(aksi == 5){
         tampilkan_statistik_unit(daftar, jumlahPegawai);
@@ -41,6 +42,7 @@ tampilkanUrutan(daftar, jumlahPegawai);
     }
     else{
         cout << "Mohon masukkan angka 1-8 sesuai kebutuhan" << endl;
+    }
     }
     return 0;
 }
