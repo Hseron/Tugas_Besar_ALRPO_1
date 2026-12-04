@@ -2,6 +2,7 @@
 #include <string>
 #include <iostream>
 #include <iomanip>
+#include <limits>
 using namespace std;
 
 int cari_pegawai(Pegawai daftar[], int jumlahPegawai, string nama_cari){
@@ -72,7 +73,9 @@ void ubah_sanksi(Pegawai daftar[], int jumlahPegawai, int poinBulan[][JUMLAH_BUL
     
     do{
     cout << "Nama Pegawai    : ";
-    cin >> nama_cari;
+    cin.clear();
+    cin.ignore(numeric_limits<streamsize>::max(), '\n'); 
+    getline(cin, nama_cari);
     
     indeks = cari_pegawai(daftar, jumlahPegawai, nama_cari);
     
